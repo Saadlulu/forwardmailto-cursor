@@ -1,0 +1,12 @@
+{
+  "name": "forwardmailto",
+  "displayName": "ForwardMailTo",
+  "version": "1.0.0",
+  "description": "Let customers reach you by email at your own domain. Reply from your inbox, Slack, or Telegram. Use Cursor to check DNS, trace delivery outcomes, and prepare routing changes for your team.",
+  "author": { "name": "SALLULU TECHNOLOGIES INC.", "email": "support@forwardmail.to" },
+  "homepage": "https://forwardmail.to",
+  "license": "MIT",
+  "keywords": ["domain-email", "email-forwarding", "dns", "slack", "telegram", "mcp"],
+  "logo": "assets/logo.png",
+  "mcpServers": "./mcp.json"
+}

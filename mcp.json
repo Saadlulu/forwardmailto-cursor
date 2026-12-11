@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "forwardmailto": {
+      "url": "https://forwardmail.to/mcp"
+    }
+  }
+}
