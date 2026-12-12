@@ -1,8 +1,8 @@
 {
   "name": "forwardmailto",
   "displayName": "ForwardMailTo",
-  "version": "1.0.0",
-  "description": "Let customers reach you by email at your own domain. Reply from your inbox, Slack, or Telegram. Use Cursor to check DNS, trace delivery outcomes, and prepare routing changes for your team.",
+  "version": "1.0.1",
+  "description": "Send and receive email using your own domain. You or your team can reply from your inbox, Slack, or Telegram. Use Cursor to check domain email forwarding, troubleshoot email delivery, and prepare changes for owner approval.",
   "author": { "name": "SALLULU TECHNOLOGIES INC.", "email": "support@forwardmail.to" },
   "homepage": "https://forwardmail.to",
   "license": "MIT",

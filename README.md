@@ -1,8 +1,10 @@
 # ForwardMailTo for Cursor
 
-Let customers reach you by email at your own domain. Reply from your inbox, Slack, or Telegram.
+**Send and receive email using your own domain.**
 
-Handle customer email yourself or let your team answer together in a connected chat. Use Cursor to check whether your domain can receive email, find out what happened to recent deliveries, or prepare a change to where mail goes.
+Give customers an address like hello@yourdomain.com. Their messages arrive in your inbox, Slack, or Telegram, where you or your team can reply from your business address.
+
+Use Cursor to check whether your domain can receive email, find out what happened to recent deliveries, or prepare a change to where mail goes.
 
 ## Connect your workspace
 
